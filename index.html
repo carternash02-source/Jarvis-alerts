@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09111d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>JARVIS Alerts</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+<header><img src="icon-192.png" alt="" width="54" height="54"><div><h1>J.A.R.V.I.S.</h1><p>Phone alerts</p></div></header>
+<section class="hero"><div class="ring"><img src="icon-192.png" alt="" width="110" height="110"></div><h2 id="status">Preparing alerts…</h2><p id="detail" aria-live="polite">Checking notification support.</p></section>
+<section class="panel">
+  <h3>Pair your iPhone</h3>
+  <p>Install this page from Safari using Add to Home Screen. Open JARVIS from your Home Screen, then enable notifications.</p>
+  <button id="enable" disabled>Enable notifications</button>
+  <div id="pair" hidden>
+    <p>Copy the encrypted code and transfer it to the laptop you own. Paste it in JARVIS Phone Alert Setup, option 2.</p>
+    <textarea readonly id="code" aria-label="Encrypted pairing code" rows="4"></textarea>
+    <div class="row"><button class="secondary" id="copy">Copy code</button><button class="secondary" id="share" hidden>Share code</button></div>
+    <p class="small">No account password or raw subscription is included. Only your JARVIS installation can decrypt the code.</p>
+  </div>
+  <button class="quiet" id="disconnect" hidden>Stop notifications on this phone</button>
+</section>
+<section class="panel"><h3>Alerts you can receive</h3><div class="item"><span class="dot red"></span>Security and lockdown</div><div class="item"><span class="dot"></span>Guest permission requests</div><div class="item"><span class="dot"></span>Reminder alerts</div><p class="small">Alerts contain generic information only. Review requests and reminders at your laptop. This page cannot control your computer.</p></section>
+<footer>BOB INDUSTRIES · J.A.R.V.I.S.</footer>
+</main>
+</body></html>

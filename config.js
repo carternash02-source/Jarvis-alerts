@@ -1,0 +1,1 @@
+window.JARVIS_CONFIG = {"vapidPublic":"BP9-IyCEF1OZWA-6DR2Dfqdz2Nrp4pEelpuS3BAoIqM25NdnPlhSfsO4MC_ATHz3uIJHW6sewsJ7FGyAHkOUDsw","pairPublic":"BHlYxWFs-I82UKsv-5bBEi0Wv9hmld9O9hIvaUiQIjg3GbxjR4cAT2_gcv9KmomyfSjtWolrXaJel49FUjJLn1k","version":1};
